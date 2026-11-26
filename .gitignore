@@ -1,0 +1,8 @@
+# Build output and local backups
+build/
+*.bak*
+
+# Your personal song library (transcriptions of songs you own stay on your Mac)
+songs/
+
+.DS_Store
